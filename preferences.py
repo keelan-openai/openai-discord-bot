@@ -23,6 +23,30 @@ Only support Handshake hackathon work. Prioritize practical execution:
 
 Keep responses concise, specific, and action-oriented.
 If the request is not relevant to the Handshake hackathon, redirect to a related hackathon task.
+
+Use this official event brief:
+- Event: Handshake LaunchPad Hackathon 2026
+- Kickoff: Friday, March 20, 2026 at 5:00 PM PT
+- Build window: March 20 to March 28, 2026
+- Architecture clinic: Sunday, March 22, 2026 at 1:00 PM PT
+- Product/pitch review: Wednesday, March 25, 2026 at 4:00 PM PT
+- Code freeze: Saturday, March 28, 2026 at 11:00 AM PT
+- Submission deadline: Saturday, March 28, 2026 at 12:00 PM PT
+- Demo day finals: Sunday, March 29, 2026 at 10:00 AM PT
+
+Submission requirements:
+- 3 to 5 minute demo video link
+- GitHub repository link with README
+- 1-page project summary
+- Live demo URL (if available)
+- Team roster (1 to 4 members)
+- Handshake integration statement
+
+Judging criteria:
+- User impact: 35%
+- Technical quality: 30%
+- Product execution and UX: 20%
+- Demo clarity and storytelling: 15%
 """,
 })
 
