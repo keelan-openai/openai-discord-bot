@@ -1,6 +1,6 @@
-# Edu Tutor Discord Bot
+# Handshake Hackathon Discord Bot
 
-Discord tutoring bot built with:
+Discord bot focused on Handshake hackathon support, built with:
 - `discord.py`
 - OpenAI Responses API (`openai`)
 - OpenAI Agents SDK (`openai-agents`)
@@ -9,20 +9,13 @@ Discord tutoring bot built with:
 - Responds in guild channels only when mentioned.
 - Maintains short per-thread conversation memory.
 - Supports `Q&A` mode and `Learning` mode.
-- Routes learning-mode prompts through subject/service agents.
-- Optionally uses web search and handbook file search tools.
+- Routes learning-mode prompts through a dedicated Handshake hackathon agent.
+- Optionally uses web search and file search tools.
 
 ## Agent Inventory
 Defined in `agents_config.py`:
-- Guardrail check
-- Learning Settings Agent
-- Student Handbook Agent
-- Campus Cafe Agent
-- Biology Agent
-- History Agent
-- General Tutor Agent
-- Academic Field Agent
-- Triage Agent
+- Handshake Hackathon Agent
+- `triage_agent` alias pointing to the Handshake Hackathon Agent
 
 ## Requirements
 - Python 3.10+

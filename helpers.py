@@ -79,7 +79,7 @@ async def handle_commands(message, guild_id, conversation_history):
             conversation_history[thread_id] = conversation_history[thread_id][-CONVERSATION_HISTORY_LENGTH:]
             return True
         await toggle_learning_mode("on", guild_id)
-        response_text = "Learning mode enabled! I'll now provide detailed guidance to help you deeply understand topics."
+        response_text = "Learning mode enabled. I will provide step-by-step coaching for your Handshake hackathon project."
         await message.channel.send(response_text)
         conversation_history[thread_id].append({"role": "assistant", "content": response_text})
         conversation_history[thread_id] = conversation_history[thread_id][-CONVERSATION_HISTORY_LENGTH:]
@@ -93,7 +93,7 @@ async def handle_commands(message, guild_id, conversation_history):
             conversation_history[thread_id] = conversation_history[thread_id][-CONVERSATION_HISTORY_LENGTH:]
             return True
         await toggle_learning_mode("off", guild_id)
-        response_text = "Q&A mode enabled. I'll give you quick answers going forward!"
+        response_text = "Q&A mode enabled. I will provide faster, concise Handshake hackathon answers."
         await message.channel.send(response_text)
         conversation_history[thread_id].append({"role": "assistant", "content": response_text})
         conversation_history[thread_id] = conversation_history[thread_id][-CONVERSATION_HISTORY_LENGTH:]
